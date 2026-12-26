@@ -9,8 +9,8 @@ import {
 import { AnimatePresence, motion } from "framer-motion";
 import { useEffect } from "react";
 
-import Home from "./pages/Home";
-import Dashboard from "./pages/dashboard";
+import Home from "./pages/home";
+import Dashboard from "./pages/Dashboard";
 import Prediction from "./pages/Prediction";
 import PredictionResults from "./pages/PredictionResults";
 import Profile from "./pages/Profile";
